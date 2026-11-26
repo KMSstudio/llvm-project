@@ -26,4 +26,4 @@ public:
 
 } // namespace llvm
 
-#endif // InterleavedLoadCombine
+#endif // LLVM_CODEGEN_INTERLEAVEDLOADCOMBINE_H

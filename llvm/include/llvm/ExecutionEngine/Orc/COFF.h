@@ -42,4 +42,4 @@ private:
 } // namespace orc
 } // namespace llvm
 
-#endif // LLVM_EXECUTIONENGINE_ORC_MACHO_H
+#endif // LLVM_EXECUTIONENGINE_ORC_COFF_H

@@ -59,4 +59,4 @@ private:
 } // namespace abi
 } // namespace llvm
 
-#endif // LLVM_ABI_ABITYPEMAPPER_H
+#endif // LLVM_ABI_IRTYPEMAPPER_H

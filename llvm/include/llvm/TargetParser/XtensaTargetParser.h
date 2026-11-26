@@ -75,4 +75,4 @@ LLVM_ABI StringRef getBaseName(StringRef CPU);
 } // namespace Xtensa
 } // namespace llvm
 
-#endif // LLVM_SUPPORT_XTENSATARGETPARSER_H
+#endif // LLVM_TARGETPARSER_XTENSATARGETPARSER_H

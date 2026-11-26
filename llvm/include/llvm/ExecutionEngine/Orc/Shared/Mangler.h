@@ -127,4 +127,4 @@ private:
 } // namespace orc
 } // namespace llvm
 
-#endif // LLVM_EXECUTIONENGINE_ORC_SHARED_MANGLING_H
+#endif // LLVM_EXECUTIONENGINE_ORC_SHARED_MANGLER_H

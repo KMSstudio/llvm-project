@@ -54,4 +54,4 @@ public:
 
 } // namespace llvm
 
-#endif // LLVM_CODEGEN_MachineFunctionAnalysis
+#endif // LLVM_CODEGEN_MACHINEFUNCTIONANALYSIS
